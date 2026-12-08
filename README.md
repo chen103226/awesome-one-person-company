@@ -554,6 +554,7 @@ Template: PHP模板
 | [Claude](https://claude.ai/)          | 长文本处理 | $0-20/月   | ⭐⭐⭐⭐⭐ |
 | [Cursor](https://cursor.sh/)          | AI编程     | $20/月     | ⭐⭐⭐⭐⭐ |
 | [v0.dev](https://v0.dev/)             | AI生成UI   | Vercel积分 | ⭐⭐⭐⭐   |
+| [帧灵 FrameSprite](https://cn.framesprite.com/) ([Global](https://www.framesprite.com/)) | 2D游戏AI精灵表生成与在线切图工具 | 免费工具 / 注册送30积分 | — |
 | [Midjourney](https://midjourney.com/) | AI绘画     | $10-60/月  | ⭐⭐⭐⭐   |
 
 ### 📱 客服与沟通
