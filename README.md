@@ -518,6 +518,8 @@ Template: PHP模板
 
 **💡 独立开发者首选**: Stripe（国际） + Lemon Squeezy（数字商品）
 
+**🌍 非美国居民出海注册美国公司（接入 Stripe）参考**: [LLCformation.cc（中文指南）](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong) — 50州官方 2027 年美国 LLC 注册费、年报费、无 SSN 申请 EIN 流程、Form 5472 申报要求及 20+ 注册服务商首年/5年真实总成本对比（数据均直接引用美国各州务卿官网并标注核验日期）。
+
 ### 📊 数据分析
 
 | 工具                                             | 类型         | 定价         | 特点     |
