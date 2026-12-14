@@ -594,6 +594,7 @@ Template: PHP模板
 | [小红书](https://xiaohongshu.com/)           | 免费 | ⭐⭐⭐⭐   | 消费品/工具     |
 
 ---
+| [SeedTopic](https://seedtopic.com/home) | 按次付费（$18起，无月费） | ⭐⭐⭐⭐ | 出海 SaaS / AI 产品 Reddit 获客（含版规预检、定时发帖、登出态核验与 REST API） |
 
 ## 📚 书籍与课程
 
