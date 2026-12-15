@@ -536,6 +536,7 @@ Template: PHP模板
 | [ConvertKit](https://convertkit.com/)     | 1K订阅者  | 创作者友好   | Newsletter |
 | [Buttondown](https://buttondown.email/)   | 100订阅者 | Markdown写作 | 技术博客   |
 | [MailerLite](https://www.mailerlite.com/) | 1K订阅者  | 自动化       | 电商/SaaS  |
+| [FairValid](https://fairvalid.com) | 每月300共享积分，需账户 | 邮箱验证，明确保留不确定结果 | 发送前检查名单 |
 | [Resend](https://resend.com/)             | 3K邮件/月 | 开发者友好   | 交易邮件   |
 
 ### 🤖 自动化与集成
