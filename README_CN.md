@@ -545,6 +545,7 @@ Template: PHP模板
 | [Zapier](https://zapier.com/) | 可视化自动化 | 5个Zaps    | 非技术用户 |
 | [Make](https://make.com/)     | 可视化自动化 | 1K操作/月  | 复杂流程   |
 | [n8n](https://n8n.io/)        | 开源自动化   | 自托管免费 | 技术用户   |
+| [ai-panel](https://ai.dtok.io/) | 开源AI网关 | 自托管免费 | 多模型统一接入 |
 
 ### 🎨 AI工具箱
 
