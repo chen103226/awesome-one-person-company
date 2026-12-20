@@ -421,6 +421,8 @@ Platform: Windows
 
 见 [快速开始](#-快速开始) 章节
 
+- **品牌 AI 工作室** – [从咖啡店菜单海报验证需求](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx)（中文实操，含试用验收、服务报价与订单对账示例）
+
 ---
 
 ## 🛠️ 工具与技术栈
