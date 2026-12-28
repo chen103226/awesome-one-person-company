@@ -628,6 +628,7 @@ Template: PHP模板
 | [Indie Hackers学习中心](https://www.indiehackers.com/start) | 免费 | $0     | ⭐⭐⭐⭐        |
 | [Y Combinator Startup School](https://startupschool.org/)   | 免费 | $0     | ⭐⭐⭐⭐⭐      |
 | [FreeCodeCamp](https://freecodecamp.org/)                   | 免费 | $0     | ⭐⭐⭐⭐ (技术) |
+| [开源商学院 Open Business School](https://github.com/AdamAIliu/ai-business-decisions) | 免费 | $0     | —               |
 
 ---
 
