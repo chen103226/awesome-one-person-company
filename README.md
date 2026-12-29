@@ -529,6 +529,13 @@ Template: PHP模板
 
 **💡 推荐**: Plausible（付费） 或 Umami（自托管）
 
+### 🧾 跨境财税与对账
+
+| 工具                                                                          | 类型           | 定价            | 特点                                                                 |
+| ----------------------------------------------------------------------------- | -------------- | --------------- | -------------------------------------------------------------------- |
+| [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/)       | Chrome 插件/CLI | 免费体检 / $19.99 买断 | 本地零上传欧英 VCS 税号审计、罚息 ROI 沙盒、DATEV EXTF/Xero 导账映射 |
+| [Coupang Tax & Settlement Reconciler](https://coupang.metamirror.club/)     | Chrome 插件/CLI | 免费对账 / $9.99 买断  | 韩国 Wing/RG/PG 对账、加算税(가산세) ROI 沙盒、더존/홈택스导账映射   |
+
 ### 📧 邮件营销
 
 | 平台                                   | 免费额度  | 特色功能     | 适合场景   |
