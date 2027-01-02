@@ -593,6 +593,8 @@ Template: PHP模板
 | [V2EX](https://v2ex.com/)                    | 免费 | ⭐⭐⭐⭐   | 技术产品        |
 | [小红书](https://xiaohongshu.com/)           | 免费 | ⭐⭐⭐⭐   | 消费品/工具     |
 
+- **SteamPageAudit** – [项目](https://steampageaudit.com/compare)（免费审计 Steam 商店页的胶囊图、短描述、标签、预告片与截图，对照 596 款未发售游戏页面基准出分并给出首要改法，完整报告 $29 一次性，适合独立游戏开发者发行前优化商店页）
+
 ---
 
 ## 📚 书籍与课程
