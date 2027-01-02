@@ -555,6 +555,7 @@ Template: PHP模板
 | [Cursor](https://cursor.sh/)          | AI编程     | $20/月     | ⭐⭐⭐⭐⭐ |
 | [v0.dev](https://v0.dev/)             | AI生成UI   | Vercel积分 | ⭐⭐⭐⭐   |
 | [Midjourney](https://midjourney.com/) | AI绘画     | $10-60/月  | ⭐⭐⭐⭐   |
+| [GenPlenty](https://genplenty.com/) | 商品图转短视频 | Lite 月付 $16 | 待评测 |
 
 ### 📱 客服与沟通
 
